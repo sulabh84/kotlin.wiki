@@ -9,4 +9,7 @@
 ![image](https://github.com/user-attachments/assets/ae58fd59-5e2f-47e2-81b9-059da49c5a4a)
 * "fun" is function which is top level function and do not need a Class
 * No import for java classes like Array because Kotlin import lots classes by default as **kotlin standard library**
-* 
+![image](https://github.com/user-attachments/assets/5565b001-7974-485c-a389-4543e3824870)
+![image](https://github.com/user-attachments/assets/58790462-f9c1-4579-82df-0e27d14cfdf5)
+* whenever you distribute the kotlin application you need to distribute **kotlin runtime** along with java runtime
+
