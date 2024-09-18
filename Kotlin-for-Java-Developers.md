@@ -2,6 +2,7 @@
 * Hint parameters
 * ![image](https://github.com/user-attachments/assets/a8536ec9-307f-4939-9312-efb282aa230c)
 ### Introduction
+* kotlin is a statically type language
 * ![image](https://github.com/user-attachments/assets/97798e99-0dfc-44b5-8b37-8c463390bc95)
 * ![image](https://github.com/user-attachments/assets/babcddbd-4391-4fe1-b02a-24731c781ab2)
 ### Basic diff b/t java & kotlin
@@ -12,4 +13,5 @@
 ![image](https://github.com/user-attachments/assets/5565b001-7974-485c-a389-4543e3824870)
 ![image](https://github.com/user-attachments/assets/58790462-f9c1-4579-82df-0e27d14cfdf5)
 * whenever you distribute the kotlin application you need to distribute **kotlin runtime** along with java runtime
-
+### Variable declaration in kotlin
+* 
