@@ -7,4 +7,6 @@
 ### Basic diff b/t java & kotlin
 * Kotlin compilation
 ![image](https://github.com/user-attachments/assets/ae58fd59-5e2f-47e2-81b9-059da49c5a4a)
+* "fun" is function which is top level function and do not need a Class
+* No import for java classes like Array because Kotlin import lots classes by default as **kotlin standard library**
 * 
