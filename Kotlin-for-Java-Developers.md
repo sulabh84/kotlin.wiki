@@ -21,4 +21,5 @@
 * you can assign new name to an existing data type
 ![image](https://github.com/user-attachments/assets/72518bda-557d-4e2d-a6cb-ec4e4d0164d9)
 ![image](https://github.com/user-attachments/assets/511dd106-a39c-4495-b49e-0da72fe97825)
+* kotlin has wrapper like println() method in kotlin which denotes System.out.Println in java
 * 
