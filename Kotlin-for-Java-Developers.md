@@ -16,7 +16,7 @@
 #### Variable declaration in kotlin
 * val - immutable like final in java 
 * var - mutable
-* no need of new keyword ** var employee = Employee("hari", 50) **
+* no need of new keyword **var employee = Employee("hari", 50)**
 #### type aliases
 * you can assign new name to an existing data type
 ![image](https://github.com/user-attachments/assets/72518bda-557d-4e2d-a6cb-ec4e4d0164d9)
@@ -26,12 +26,12 @@
 * java has hard keywords but kotlin has hard and soft keywords
 * list can be get as index and map can be used with keys as property
 ![image](https://github.com/user-attachments/assets/fdc8eae0-783b-4788-a29f-d2b04770aa4e)
-* Kotlin has its own ** String ** class - length is a property unlike java as a method
-* Kotlin does not raise compilation error for ** checked exceptions **
-* ** All exceptions are unchecked exceptions in kotlin **
-* ** throws ** does not exists in kotlin
-* ** ternary operator ** is not available in kotlin like x ? y : z
-* normal ** for loop ** does not exist in kotlin like for( i=0; i<6; i++)
-* kotlin does not have ** static ** keyword still concept is still there
-* there is no ** new ** keyword like emp = new Emp()
+* Kotlin has its own **String** class - length is a property unlike java as a method
+* Kotlin does not raise compilation error for **checked exceptions**
+* **All exceptions are unchecked exceptions in kotlin**
+* **throws** does not exists in kotlin
+* **ternary operator** is not available in kotlin like x ? y : z
+* normal **for loop** does not exist in kotlin like for( i=0; i<6; i++)
+* kotlin does not have **static** keyword still concept is still there
+* there is no **new** keyword like emp = new Emp()
 * 
