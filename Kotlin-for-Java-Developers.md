@@ -6,15 +6,19 @@
 * ![image](https://github.com/user-attachments/assets/97798e99-0dfc-44b5-8b37-8c463390bc95)
 * ![image](https://github.com/user-attachments/assets/babcddbd-4391-4fe1-b02a-24731c781ab2)
 ### Basic diff b/t java & kotlin
-* Kotlin compilation
+#### Kotlin compilation
 ![image](https://github.com/user-attachments/assets/ae58fd59-5e2f-47e2-81b9-059da49c5a4a)
 * "fun" is function which is top level function and do not need a Class
 * No import for java classes like Array because Kotlin import lots classes by default as **kotlin standard library**
 ![image](https://github.com/user-attachments/assets/5565b001-7974-485c-a389-4543e3824870)
 ![image](https://github.com/user-attachments/assets/58790462-f9c1-4579-82df-0e27d14cfdf5)
 * whenever you distribute the kotlin application you need to distribute **kotlin runtime** along with java runtime
-### Variable declaration in kotlin
+#### Variable declaration in kotlin
 * val - immutable like final in java 
 * var - mutable
 * no need of new keyword ** var employee = Employee("hari", 50) **
+#### type aliases
+* you can assign new name to an existing data type
+![image](https://github.com/user-attachments/assets/72518bda-557d-4e2d-a6cb-ec4e4d0164d9)
+![image](https://github.com/user-attachments/assets/511dd106-a39c-4495-b49e-0da72fe97825)
 * 
