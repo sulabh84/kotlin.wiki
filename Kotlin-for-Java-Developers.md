@@ -14,4 +14,7 @@
 ![image](https://github.com/user-attachments/assets/58790462-f9c1-4579-82df-0e27d14cfdf5)
 * whenever you distribute the kotlin application you need to distribute **kotlin runtime** along with java runtime
 ### Variable declaration in kotlin
+* val - immutable like final in java 
+* var - mutable
+* no need of new keyword ** var employee = Employee("hari", 50) **
 * 
