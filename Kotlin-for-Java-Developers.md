@@ -40,4 +40,15 @@
 * "==" is actually calling ".equals()" method
 * for reference equality we need to use "==="
 * ![image](https://github.com/user-attachments/assets/e33f4f6b-a68a-4897-ba0a-cc6859dd2a07)
+#### bit operators and smart casting in kotlin
+* bitwise operator need to spell out like **|=or**, **&=and**,
+* instanceof can be replaced with **is** or **!is**
+* for casting use **as** keyword
+* in kotlin there is no casting is need because kotlin does **smart casting**
+* ![image](https://github.com/user-attachments/assets/f66253e3-4e64-44b6-a320-e51fad552d1f)
+#### String Templates
+* ![image](https://github.com/user-attachments/assets/acceda77-e5ef-4e08-b8c3-dfa0b358757e)
+* ![image](https://github.com/user-attachments/assets/d726efc0-832f-42a8-867f-e448ba4f5f8e)
+* ![image](https://github.com/user-attachments/assets/9e8f971d-06ed-4308-a793-e9b10d821527)
+* ![image](https://github.com/user-attachments/assets/3bb1a32a-131c-48fc-810a-3844df6da8de)
 * 
