@@ -59,4 +59,6 @@
 * default is "|"
 * ![image](https://github.com/user-attachments/assets/5cab5bfb-78ca-4ea4-b509-7a5afe46239a)
 * ![image](https://github.com/user-attachments/assets/20bd5836-83da-45e7-b930-9d837d414a66)
-* 
+#### REPL (Read, Eval, Print Loop)
+* go to Tools->REPL in intellij
+
