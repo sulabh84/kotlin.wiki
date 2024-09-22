@@ -14,4 +14,9 @@
 * ![image](https://github.com/user-attachments/assets/250c9833-4f10-46ba-ae79-78e641767296)
 * Primitive int array like in java "int[]"
 * ![image](https://github.com/user-attachments/assets/41179f68-c50a-49bb-ac30-40e0b5937f06)
+* Primitive int array in kotlin
+* ![image](https://github.com/user-attachments/assets/d7b324c0-e06c-4f29-a3bd-b3da5001237c)
+* ![image](https://github.com/user-attachments/assets/828e65a7-4e0e-4a7b-8586-33d0b49ad58f)
+* Convert to Int type array to any type array
 * 
+![image](https://github.com/user-attachments/assets/fd0f1321-a748-4d21-baa9-75aa15d05eb0)
