@@ -19,3 +19,7 @@
 * ![image](https://github.com/user-attachments/assets/828e65a7-4e0e-4a7b-8586-33d0b49ad58f)
 * Convert to Int type array to any type array
 * ![image](https://github.com/user-attachments/assets/fd0f1321-a748-4d21-baa9-75aa15d05eb0)
+#### Null References in Kotlin
+* Nullable variable in Kotlin otherwise kotlin compiler through exception for assigning null to a variable
+* ![image](https://github.com/user-attachments/assets/4083cbb9-a9ac-4c27-acc2-e28d2984ad6c)
+* 
