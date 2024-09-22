@@ -51,4 +51,12 @@
 * ![image](https://github.com/user-attachments/assets/d726efc0-832f-42a8-867f-e448ba4f5f8e)
 * ![image](https://github.com/user-attachments/assets/9e8f971d-06ed-4308-a793-e9b10d821527)
 * ![image](https://github.com/user-attachments/assets/3bb1a32a-131c-48fc-810a-3844df6da8de)
+#### Raw Strings in Kotlin ( Triple quoted Strings )
+* ![image](https://github.com/user-attachments/assets/93464836-65b1-474a-bcbd-6d958bece2b6)
+* ![image](https://github.com/user-attachments/assets/6d04e95a-4760-45ae-86e8-05ca27ef4490)
+* **Trim Character* is used to indentation of the code 
+* ![image](https://github.com/user-attachments/assets/716d5703-d469-4851-b6d1-e2ab7ab54630)
+* default is "|"
+* ![image](https://github.com/user-attachments/assets/5cab5bfb-78ca-4ea4-b509-7a5afe46239a)
+* ![image](https://github.com/user-attachments/assets/20bd5836-83da-45e7-b930-9d837d414a66)
 * 
