@@ -22,4 +22,14 @@
 #### Null References in Kotlin
 * Nullable variable in Kotlin otherwise kotlin compiler through exception for assigning null to a variable
 * ![image](https://github.com/user-attachments/assets/4083cbb9-a9ac-4c27-acc2-e28d2984ad6c)
+* Once you made variable Nullable then you cannot call its methods until null check is done
+* ![image](https://github.com/user-attachments/assets/31b5331e-eeb5-4983-ac73-09eb4ed00bfa)
+* safe access expression can reduce null checks, below code call toUpperCase only if str is not null
+* ![image](https://github.com/user-attachments/assets/7b62c770-b871-4166-9bc9-edfdbc4fa9f2)
+* ![image](https://github.com/user-attachments/assets/d3a0a74b-f88d-46ac-81c8-fa5aed5cc686)
+* **Elvis Operator** **?:** assign something if variable is null
+* ![image](https://github.com/user-attachments/assets/58ab83b6-48a6-443c-a31a-ad8af8dc8ede)
+* ![image](https://github.com/user-attachments/assets/c9ba0640-1ba8-42d9-b67c-8d0857dcf57d)
 * 
+![image](https://github.com/user-attachments/assets/28614491-7c6f-47ae-8127-be40dc39ee62)
+
