@@ -30,6 +30,13 @@
 * **Elvis Operator** **?:** assign something if variable is null
 * ![image](https://github.com/user-attachments/assets/58ab83b6-48a6-443c-a31a-ad8af8dc8ede)
 * ![image](https://github.com/user-attachments/assets/c9ba0640-1ba8-42d9-b67c-8d0857dcf57d)
+* ![image](https://github.com/user-attachments/assets/28614491-7c6f-47ae-8127-be40dc39ee62)
+* if you want to use everywhere "?" for null check and you know variable cant be null for sure then use "!!". This will throw Kotlin.KotlinNullpointerException if variable is null
+* ![image](https://github.com/user-attachments/assets/fb89328d-a6b6-4a5b-a9dd-5b3eb2c406bd)
+* Nullable type cannot be passed to Non-Nullable type
+* ![image](https://github.com/user-attachments/assets/fe19068a-99c0-46fb-894d-fc4cc580609b)
+* use "let" function if you want to call something if variable is not null otherwise do not call the method
 * 
-![image](https://github.com/user-attachments/assets/28614491-7c6f-47ae-8127-be40dc39ee62)
+![image](https://github.com/user-attachments/assets/fbe0897e-0ea5-46d4-829a-151d448b5b43)
+
 
