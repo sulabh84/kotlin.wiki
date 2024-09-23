@@ -36,7 +36,6 @@
 * Nullable type cannot be passed to Non-Nullable type
 * ![image](https://github.com/user-attachments/assets/fe19068a-99c0-46fb-894d-fc4cc580609b)
 * use "let" function if you want to call something if variable is not null otherwise do not call the method
-* 
-![image](https://github.com/user-attachments/assets/fbe0897e-0ea5-46d4-829a-151d448b5b43)
+* ![image](https://github.com/user-attachments/assets/fbe0897e-0ea5-46d4-829a-151d448b5b43)
 
 
