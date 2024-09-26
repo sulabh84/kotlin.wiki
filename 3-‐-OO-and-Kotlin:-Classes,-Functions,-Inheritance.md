@@ -45,5 +45,18 @@
 * ![image](https://github.com/user-attachments/assets/edbb28d7-4266-439d-a584-1ffb1cb8757b)
 * we can remove this to reduce amount of code
 * ![image](https://github.com/user-attachments/assets/eed40f37-f7a9-4b03-8b5b-26549abe28b5)
+#### Inline Functions
+* function body will be directly converted to the byte code rather than a function call
+* ![image](https://github.com/user-attachments/assets/5d24e08b-4db3-4efe-9370-70d6beb2b72b)
+#### Inheritance in Kotlin
+* Everything in kotlin by default is "public final"
+* ![image](https://github.com/user-attachments/assets/0e9b877c-773d-449a-8438-41b24f632bd2)
+* Another short way to call super's primary constructor
+* ![image](https://github.com/user-attachments/assets/8a2cc31b-0e81-4b5f-8a5d-ae8c01622519)
+* Abstract class
+* ![image](https://github.com/user-attachments/assets/147399d9-3e8d-4015-90c2-a4f249e2b586)
+* Open keyword is redundant in above code
+* ![image](https://github.com/user-attachments/assets/a293a808-adec-472d-ac45-e7682e9337b6)
+* Overriding methods
+* ![image](https://github.com/user-attachments/assets/59d2a956-ab7f-483e-b8db-aa60d69613a0)
 * 
-
