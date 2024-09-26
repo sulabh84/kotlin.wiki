@@ -59,4 +59,6 @@
 * ![image](https://github.com/user-attachments/assets/a293a808-adec-472d-ac45-e7682e9337b6)
 * Overriding methods
 * ![image](https://github.com/user-attachments/assets/59d2a956-ab7f-483e-b8db-aa60d69613a0)
+* calling secondary constructor in child class
+* ![image](https://github.com/user-attachments/assets/5e691592-ff74-441a-a72e-0ae1403102d5)
 * 
