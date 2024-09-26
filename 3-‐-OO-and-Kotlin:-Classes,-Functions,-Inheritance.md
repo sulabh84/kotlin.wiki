@@ -62,3 +62,13 @@
 * calling secondary constructor in child class
 * ![image](https://github.com/user-attachments/assets/5e691592-ff74-441a-a72e-0ae1403102d5)
 * you cant extend the "Data" classes like you cant add "open" keyword
+#### Interfaces in Kotlin
+* ![image](https://github.com/user-attachments/assets/bad54343-dc32-4fbd-83b6-b6b7cc25b176)
+* Property initialization is not allowed in interfaces
+* ![image](https://github.com/user-attachments/assets/55825528-6ea0-4406-ba2b-90e965ece947)
+* To resolve the issue we need to implement get method
+* ![image](https://github.com/user-attachments/assets/674f9b2d-654a-4c7f-9801-9ca2a4f4d693)
+* we can override the property in child class
+* ![image](https://github.com/user-attachments/assets/4a4f9cca-5b17-4c5e-a252-840f21832ebd)
+#### Singletons in Kotlin
+* 
