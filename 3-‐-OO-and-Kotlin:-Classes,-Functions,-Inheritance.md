@@ -22,4 +22,17 @@
 * ![image](https://github.com/user-attachments/assets/979e32f2-faea-44e0-9c55-34f38d0d355c)
 * Custom Getter/Setter for a field
 * ![image](https://github.com/user-attachments/assets/308bd9b8-adc1-4241-8790-2ea911bc106c)
+#### Constants and Data Classes
+* ![image](https://github.com/user-attachments/assets/77fd05e7-5839-4f00-91fc-f3f993c8362f)
+* **Data Class** it is kind of a pojo class in java
+* It some functions for free like toString, custom implementation of equals and Hashcode, and a copy function
+* It must have atleast one parameter in primary constructor and it should be marked as "val" or "var"
+* it cant be Abstract, Sealed or Inner classes
+* ![image](https://github.com/user-attachments/assets/eb2790c9-029e-4d74-b65b-9b3ec3026950)
+* ![image](https://github.com/user-attachments/assets/a220d401-dc36-41a8-9b50-beb1f1f22ee8)
+#### Kotlin Function Basics
+* ![image](https://github.com/user-attachments/assets/c4512edc-aec2-4ebf-9034-7b941c45b293)
+* Short form
+* ![image](https://github.com/user-attachments/assets/4f7b7a4b-0072-40ac-a9ce-3e8c6dc212d9)
+* ![image](https://github.com/user-attachments/assets/19ab187f-aaa9-48f1-a3ca-0d11215bbdfa)
 * 
