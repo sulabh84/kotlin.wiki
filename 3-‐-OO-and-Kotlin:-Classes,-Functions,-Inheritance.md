@@ -74,4 +74,13 @@
 * **Object** class will have one only one instance of a class
 * ![image](https://github.com/user-attachments/assets/43019326-89c5-4581-833a-6f0c7be61ef1)
 * ![image](https://github.com/user-attachments/assets/26413fab-5668-4504-a960-e62f125c5180)
+#### Companion Objects in Kotlin
+* we can not use static in kotlin
+* we use it if we want to call a method inside a class without creating a instance of the class
+* ![image](https://github.com/user-attachments/assets/64a51920-9e4d-4d6b-8002-a65e1df63f55)
+* ![image](https://github.com/user-attachments/assets/93e20e10-de2b-4bfb-bf29-2377344d506c)
+* Can be used as factory pattern
+* ![image](https://github.com/user-attachments/assets/59c54b95-bbfd-472e-83c5-9c616daf3f44)
+* ![image](https://github.com/user-attachments/assets/938a04ac-db07-4db6-881e-31ed97130233)
+* ![image](https://github.com/user-attachments/assets/cb556a57-0ffe-46b8-88b3-7200d359a092)
 * 
