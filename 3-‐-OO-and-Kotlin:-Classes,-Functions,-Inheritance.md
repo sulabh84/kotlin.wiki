@@ -40,4 +40,10 @@
 * ![image](https://github.com/user-attachments/assets/7781b1e7-459b-4752-998c-c7eb583855e9)
 * **Spread Operator** it will unpack the array and pass in the function argument
 * ![image](https://github.com/user-attachments/assets/82c19e79-9fde-4644-b353-c6ce2b1cb815)
+#### Extension Functions
+* extension function can include new functions in a Class like an illusion
+* ![image](https://github.com/user-attachments/assets/edbb28d7-4266-439d-a584-1ffb1cb8757b)
+* we can remove this to reduce amount of code
+* ![image](https://github.com/user-attachments/assets/eed40f37-f7a9-4b03-8b5b-26549abe28b5)
 * 
+
