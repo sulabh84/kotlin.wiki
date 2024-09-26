@@ -20,4 +20,6 @@
 * ![image](https://github.com/user-attachments/assets/f3bafa63-3ea0-402e-b74b-c846666ab431)
 * Short form of above
 * ![image](https://github.com/user-attachments/assets/979e32f2-faea-44e0-9c55-34f38d0d355c)
+* Custom Getter/Setter for a field
+* ![image](https://github.com/user-attachments/assets/308bd9b8-adc1-4241-8790-2ea911bc106c)
 * 
