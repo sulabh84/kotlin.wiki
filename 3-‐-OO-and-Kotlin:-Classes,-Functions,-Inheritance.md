@@ -35,4 +35,9 @@
 * Short form
 * ![image](https://github.com/user-attachments/assets/4f7b7a4b-0072-40ac-a9ce-3e8c6dc212d9)
 * ![image](https://github.com/user-attachments/assets/19ab187f-aaa9-48f1-a3ca-0d11215bbdfa)
+* **vararg** is the list/array parameter in a function and it can be only "vararg" parameter in the function 
+* it does not need to be last parameter in the argument list
+* ![image](https://github.com/user-attachments/assets/7781b1e7-459b-4752-998c-c7eb583855e9)
+* **Spread Operator** it will unpack the array and pass in the function argument
+* ![image](https://github.com/user-attachments/assets/82c19e79-9fde-4644-b353-c6ce2b1cb815)
 * 
