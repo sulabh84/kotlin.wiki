@@ -71,4 +71,7 @@
 * we can override the property in child class
 * ![image](https://github.com/user-attachments/assets/4a4f9cca-5b17-4c5e-a252-840f21832ebd)
 #### Singletons in Kotlin
+* **Object** class will have one only one instance of a class
+* ![image](https://github.com/user-attachments/assets/43019326-89c5-4581-833a-6f0c7be61ef1)
+* ![image](https://github.com/user-attachments/assets/26413fab-5668-4504-a960-e62f125c5180)
 * 
