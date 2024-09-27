@@ -98,4 +98,8 @@
 * ![image](https://github.com/user-attachments/assets/d6872954-679d-4949-a6e0-c3d774c425e6)
 * ![image](https://github.com/user-attachments/assets/2350123b-cc13-4aff-9173-778c60ab30e3)
 * ![image](https://github.com/user-attachments/assets/a3117657-8b84-49f3-88f0-7e0a97605b36)
+* ![image](https://github.com/user-attachments/assets/ccc92919-8d0f-448d-90f9-edea6bb63ff4)
+* Now public final functions and classes from another module can be imported
+* we can define aliases as well for imports
+* ![image](https://github.com/user-attachments/assets/5af23165-438b-4cb5-b41c-b00861d204f7)
 * 
