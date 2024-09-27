@@ -70,7 +70,7 @@
 * ![image](https://github.com/user-attachments/assets/674f9b2d-654a-4c7f-9801-9ca2a4f4d693)
 * we can override the property in child class
 * ![image](https://github.com/user-attachments/assets/4a4f9cca-5b17-4c5e-a252-840f21832ebd)
-#### Singletons in Kotlin
+#### Singletons in Kotlin (Object)
 * **Object** class will have one only one instance of a class
 * ![image](https://github.com/user-attachments/assets/43019326-89c5-4581-833a-6f0c7be61ef1)
 * ![image](https://github.com/user-attachments/assets/26413fab-5668-4504-a960-e62f125c5180)
@@ -87,4 +87,15 @@
 * ![image](https://github.com/user-attachments/assets/a1bb16d4-bd93-4f6d-9864-88d313989ef8)
 * ![image](https://github.com/user-attachments/assets/ca75be62-b7ed-423f-9829-734204893e0c)
 * Instance is not singleton even if we used "object" keyword
+#### Enums in Kotlin
+* ![image](https://github.com/user-attachments/assets/03f08d7a-bc39-4193-bba5-8b6596100943)
+#### Imports in Kotlin
+* its fine in kotlin if package name does not match the directory name 
+* kotlin will automatically import top level function package
+* "Module" on kotlin
+* ![image](https://github.com/user-attachments/assets/d15a9ef6-af08-45e0-8639-5c913ee109db)
+* Add Module dependency
+* ![image](https://github.com/user-attachments/assets/d6872954-679d-4949-a6e0-c3d774c425e6)
+* ![image](https://github.com/user-attachments/assets/2350123b-cc13-4aff-9173-778c60ab30e3)
+* ![image](https://github.com/user-attachments/assets/a3117657-8b84-49f3-88f0-7e0a97605b36)
 * 
