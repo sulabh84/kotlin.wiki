@@ -83,4 +83,8 @@
 * ![image](https://github.com/user-attachments/assets/59c54b95-bbfd-472e-83c5-9c616daf3f44)
 * ![image](https://github.com/user-attachments/assets/938a04ac-db07-4db6-881e-31ed97130233)
 * ![image](https://github.com/user-attachments/assets/cb556a57-0ffe-46b8-88b3-7200d359a092)
+#### Anonymous Objects in Kotlin
+* ![image](https://github.com/user-attachments/assets/a1bb16d4-bd93-4f6d-9864-88d313989ef8)
+* ![image](https://github.com/user-attachments/assets/ca75be62-b7ed-423f-9829-734204893e0c)
+* Instance is not singleton even if we used "object" keyword
 * 
