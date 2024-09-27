@@ -102,4 +102,7 @@
 * Now public final functions and classes from another module can be imported
 * we can define aliases as well for imports
 * ![image](https://github.com/user-attachments/assets/5af23165-438b-4cb5-b41c-b00861d204f7)
+#### Internal access Modifier in Kotlin
+* internal marked function can not be accessed out the module
+* ![image](https://github.com/user-attachments/assets/22767c78-fcb8-462e-a3bd-16229c354942)
 * 
