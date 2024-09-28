@@ -55,4 +55,10 @@
 * We can write "When" without any param
 * ![image](https://github.com/user-attachments/assets/a63334c1-bcc7-47bb-8b7f-db74ace25ee9)
 #### Try/Catch expression
+* Note: Kotlin does not distinguish between checked and unchecked exceptions
+* ![image](https://github.com/user-attachments/assets/bcfebd76-b3bd-4c2e-9909-c45c4e91372d)
+* ![image](https://github.com/user-attachments/assets/54d5729d-9572-4e36-ad06-e0e48ab25021)
+* Note: value returned in finally block will never be used
+* We can use Elvis operator for null value
+* ![image](https://github.com/user-attachments/assets/22e79fc8-bc62-460c-8635-4b4e0766512a)
 * 
