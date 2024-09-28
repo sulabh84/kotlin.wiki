@@ -52,4 +52,6 @@
 * ![image](https://github.com/user-attachments/assets/83751e67-870c-4843-ba41-46278cbad799)
 * If we use as an expression then we need to have "else" as default behavior otherwise compiler will through error
 * ![image](https://github.com/user-attachments/assets/36309460-7301-4285-a8e4-accfbecdd40d)
+* We can write "When" without any param
+* ![image](https://github.com/user-attachments/assets/a63334c1-bcc7-47bb-8b7f-db74ace25ee9)
 * 
