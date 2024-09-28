@@ -24,4 +24,43 @@
 * If we need to apply upper case of outer lambda string then we can use label
 * ![image](https://github.com/user-attachments/assets/ec280ea2-1ba6-4527-9bd8-7296625a02fd)
 #### Lists
-* 
+* all collection classes can be found in kotlin.collection package
+* kotlin has notion of mutable and immutable collections
+* immutable collection will return brand new collection on every time any change happen to a collection
+* Collection interface has MutableCollection and ImmutableCollection as a child interface
+* kotlin creates by default immutable list
+* ![image](https://github.com/user-attachments/assets/bcba2b58-4fb3-443a-aa8c-9744b923ec35)
+* Non null list
+* ![image](https://github.com/user-attachments/assets/4a3620cb-5c6b-488c-b566-2eefbbd25aca)
+* java array list creation and it will be a mutable list
+* ![image](https://github.com/user-attachments/assets/ac5929d0-69db-4558-a22d-eb54713edfd4)
+* ![image](https://github.com/user-attachments/assets/8308dd75-95b2-4f1b-a9fd-931b9bc543a2)
+* Convert array to a list
+* ![image](https://github.com/user-attachments/assets/8f44fe0d-7ada-4004-897c-e1a13ed2a88e)
+* ![image](https://github.com/user-attachments/assets/a001b240-a133-464a-9398-0f1acb4c1265)
+* ![image](https://github.com/user-attachments/assets/a0de5e16-eef9-4b4a-aca8-77f9eeeac607)
+* ![image](https://github.com/user-attachments/assets/7d2098b2-7a79-4876-8e06-513223359bcd)
+#### Kotlin collections functions
+* list.last(), list.asReversed(), list.max(), 
+* list.getOrNull(5) - get the element if 5 position there otherwise null rather IndexOutOfBound Exception
+* list1.zip(list2) create a list of Pair class elements
+* ![image](https://github.com/user-attachments/assets/2fdb305f-59e0-4e4c-9561-3db9cc9ca55d)
+* to get list of two list
+* ![image](https://github.com/user-attachments/assets/f43d3d3b-6a65-4e68-bbb1-e5230203fd55)
+* merge two list
+* ![image](https://github.com/user-attachments/assets/0b78c5cf-3318-4d73-9340-72f6eb922ecc)
+* union means merge two list with no duplicate
+* ![image](https://github.com/user-attachments/assets/907f8bdd-9957-48e1-8bd7-0bfbb862a11a)
+* remove duplicate from a list
+* ![image](https://github.com/user-attachments/assets/d18d8211-d77d-4397-8103-ef5cf6947fbe)
+* list.toMutableList() - to get mutable list from a immutable list 
+#### Maps and Destructuring Declarations
+* ![image](https://github.com/user-attachments/assets/7824e7fe-397e-4794-9494-502ef67d8f6b)
+* ![image](https://github.com/user-attachments/assets/676bf0b9-b18c-4b09-8dc1-7893d4ff4069)
+* Mutable Map
+* ![image](https://github.com/user-attachments/assets/c9d77079-2096-47d0-9da2-28122dc6e61b)
+* Above return LinkedHashMap by kotlin
+* hashMapOf() - use this function to get java HashMap 
+* ![image](https://github.com/user-attachments/assets/8288cf20-646e-41f8-8247-44f8c094a454)
+* destructuring declaration
+* ![image](https://github.com/user-attachments/assets/7c753118-a802-4a62-9701-f2cef3c6fef1)
