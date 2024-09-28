@@ -30,4 +30,7 @@
 * we name loops and we can say break which loop
 * in below example we want to break "J" loop when "K" loop reach to value 7
 * ![image](https://github.com/user-attachments/assets/e8b18dda-fa2b-4d71-afc0-a5484c1a64d0)
+* same with "continue" statement
+* ![image](https://github.com/user-attachments/assets/8ec6c18a-dab6-411a-a121-82aab52ade16)
+#### The If statement
 * 
