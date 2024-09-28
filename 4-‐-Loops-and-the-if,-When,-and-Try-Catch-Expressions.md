@@ -42,4 +42,14 @@
 * ![image](https://github.com/user-attachments/assets/b7f546fc-2527-4759-a289-91c3c0a8dfd4)
 * we can capture "Unit" class as well in "If" expression
 * ![image](https://github.com/user-attachments/assets/8c73b4d5-b61f-45b5-b565-5e40a2b276e7)
+#### when Expression
+* it is similar to Switch statement in java
+* ![image](https://github.com/user-attachments/assets/1dc4682e-3bb7-411d-b6b2-dea12ffc4a5d)
+* Note: By default each case has break in Kotlin "When" and we can't remove break, means we can run only one branch at a time
+* ![image](https://github.com/user-attachments/assets/2878593b-1a3f-4ced-978a-15e10dde4b9d)
+* ![image](https://github.com/user-attachments/assets/a379e04b-0603-4d56-aad6-56861c90008e)
+* ![image](https://github.com/user-attachments/assets/99170d7c-1a61-4fe3-a46d-25a7c53dd14d)
+* ![image](https://github.com/user-attachments/assets/83751e67-870c-4843-ba41-46278cbad799)
+* If we use as an expression then we need to have "else" as default behavior otherwise compiler will through error
+* ![image](https://github.com/user-attachments/assets/36309460-7301-4285-a8e4-accfbecdd40d)
 * 
