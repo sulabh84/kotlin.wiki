@@ -17,4 +17,10 @@
 * ![image](https://github.com/user-attachments/assets/ddeb720a-7f37-4d02-a1c1-92a094e36645)
 * we can use "apply" lambda as well
 * ![image](https://github.com/user-attachments/assets/9d355a8a-da4f-43d2-b15c-5dbbfd54a908)
+* We will shorten the below code
+* ![image](https://github.com/user-attachments/assets/b39c2dc6-b9b1-48c2-b217-35e90d35da4a)
+* Short code with lambda (Note if we need to return only from lambda not from function then we need to use label)
+* ![image](https://github.com/user-attachments/assets/53de297d-b791-4d81-a4f6-c6a99c51524d)
+* If we need to apply upper case of outer lambda string then we can use label
+* ![image](https://github.com/user-attachments/assets/ec280ea2-1ba6-4527-9bd8-7296625a02fd)
 * 
