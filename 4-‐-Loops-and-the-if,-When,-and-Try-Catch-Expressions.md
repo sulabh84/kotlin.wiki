@@ -27,4 +27,7 @@
 * ![image](https://github.com/user-attachments/assets/371d916c-5f20-44a9-a104-41bb58f3ecc1)
 * we can use "forEach" or "forEachIndex" to iterate
 * ![image](https://github.com/user-attachments/assets/d37b448f-ffa0-4e74-b459-b16620d62942)
+* we name loops and we can say break which loop
+* in below example we want to break "J" loop when "K" loop reach to value 7
+* ![image](https://github.com/user-attachments/assets/e8b18dda-fa2b-4d71-afc0-a5484c1a64d0)
 * 
