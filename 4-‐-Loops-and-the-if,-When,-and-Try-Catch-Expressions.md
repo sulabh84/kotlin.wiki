@@ -7,3 +7,16 @@
 * ![image](https://github.com/user-attachments/assets/ea632a16-0cf1-4779-8d59-3edb51748ee2)
 * ![image](https://github.com/user-attachments/assets/184e937f-59d9-4e4e-8cbf-b34a1d6297a9)
 * ![image](https://github.com/user-attachments/assets/afa570eb-9861-4c74-9f1f-aecf81c53f62)
+* you can look through string range
+* ![image](https://github.com/user-attachments/assets/c659b3ef-a5d5-491a-877c-5ee37895c351)
+* we can print each character of a string because iterator is defined
+* ![image](https://github.com/user-attachments/assets/239dc6f2-a6ca-4817-abec-296bad4f35b5)
+* loop with steps defined
+* ![image](https://github.com/user-attachments/assets/c42bfd6e-bb2c-45ba-9262-1fd6f1ce2fb6)
+* reverse the loop
+* ![image](https://github.com/user-attachments/assets/83b670d3-fdff-4d25-92db-c534b591a2f5)
+* ![image](https://github.com/user-attachments/assets/1743f3b1-5b82-430c-8546-d465c84b14c3)
+* exclude the last number
+* ![image](https://github.com/user-attachments/assets/2089c45c-c7c0-4594-8679-b520c3b76b21)
+* ![image](https://github.com/user-attachments/assets/dfa897d7-c6a3-4234-80d9-07c02a5405ac)
+* 
