@@ -23,4 +23,5 @@
 * ![image](https://github.com/user-attachments/assets/53de297d-b791-4d81-a4f6-c6a99c51524d)
 * If we need to apply upper case of outer lambda string then we can use label
 * ![image](https://github.com/user-attachments/assets/ec280ea2-1ba6-4527-9bd8-7296625a02fd)
+#### Lists
 * 
