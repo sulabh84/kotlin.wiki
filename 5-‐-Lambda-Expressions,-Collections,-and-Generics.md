@@ -64,3 +64,11 @@
 * ![image](https://github.com/user-attachments/assets/8288cf20-646e-41f8-8247-44f8c094a454)
 * destructuring declaration
 * ![image](https://github.com/user-attachments/assets/7c753118-a802-4a62-9701-f2cef3c6fef1)
+* ![image](https://github.com/user-attachments/assets/389f81c4-7bcb-4361-88b1-8db0c7adaeb0)
+* we can rewrite the above as 
+* ![image](https://github.com/user-attachments/assets/f40b88e6-5f4f-4b0d-957d-55e348e4b991)
+* To create destructuring on custom classes then we need to implement "component function", Pair and Map.Entry class has implemented it
+* ![image](https://github.com/user-attachments/assets/1021b362-9486-4132-bbce-2d5b45665582)
+* ![image](https://github.com/user-attachments/assets/5f17a9e7-69b6-4f48-a638-d6e39c446bda)
+* Note: "data" class by default implement "component function" so we can also rewrite it as below
+* ![image](https://github.com/user-attachments/assets/ea8a0fe9-81b9-431f-97f8-8cbdba203ff2)
