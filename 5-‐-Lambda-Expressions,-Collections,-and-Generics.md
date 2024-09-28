@@ -72,3 +72,16 @@
 * ![image](https://github.com/user-attachments/assets/5f17a9e7-69b6-4f48-a638-d6e39c446bda)
 * Note: "data" class by default implement "component function" so we can also rewrite it as below
 * ![image](https://github.com/user-attachments/assets/ea8a0fe9-81b9-431f-97f8-8cbdba203ff2)
+#### Sets in kotlin
+* set.plus(value) - to add an element in a set, it will always return the new set regardless of mutable/immutable base set
+* set.minus(value) - remove an element from a set
+* set.average() - to get an average
+* set.drop(3) - drop the first three element from the set
+* ![image](https://github.com/user-attachments/assets/e4ae6be3-7024-454f-9bdc-9e8a409f4d60)
+* plus, minus function comes from Immutable interface and Mutable Interface is derived from Immutable interface
+#### More Collection functions in kotlin
+* set.filter { it %2 != 0 }
+* ![image](https://github.com/user-attachments/assets/15e3eb0a-3461-4f3f-8222-4b598efe61ce)
+* filter function always return a new map and does not update the existing map
+* ![image](https://github.com/user-attachments/assets/a3997977-ba53-4118-8746-30e2fcf123a5)
+* 
