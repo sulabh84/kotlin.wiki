@@ -39,4 +39,7 @@
 * ![image](https://github.com/user-attachments/assets/9bbcf42e-0e00-4888-8c96-e6a549f82d47)
 * Note: if we use "If" as an expression then we need to provide both "If" and "Else" otherwise compiler throw error
 * ![image](https://github.com/user-attachments/assets/1125c8af-84b3-40b8-b9cf-966581bf880c)
+* ![image](https://github.com/user-attachments/assets/b7f546fc-2527-4759-a289-91c3c0a8dfd4)
+* we can capture "Unit" class as well in "If" expression
+* ![image](https://github.com/user-attachments/assets/8c73b4d5-b61f-45b5-b565-5e40a2b276e7)
 * 
