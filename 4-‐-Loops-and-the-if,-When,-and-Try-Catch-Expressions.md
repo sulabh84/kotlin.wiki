@@ -36,4 +36,7 @@
 * If in kotlin can be use as a statement or expression
 * kotlin dont has ternary operator but we can use "If" expression for the same
 * ![image](https://github.com/user-attachments/assets/c04fb0c9-24b5-486d-b0cb-0eeda12f0b63)
+* ![image](https://github.com/user-attachments/assets/9bbcf42e-0e00-4888-8c96-e6a549f82d47)
+* Note: if we use "If" as an expression then we need to provide both "If" and "Else" otherwise compiler throw error
+* ![image](https://github.com/user-attachments/assets/1125c8af-84b3-40b8-b9cf-966581bf880c)
 * 
