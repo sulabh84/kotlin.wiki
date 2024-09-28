@@ -33,4 +33,7 @@
 * same with "continue" statement
 * ![image](https://github.com/user-attachments/assets/8ec6c18a-dab6-411a-a121-82aab52ade16)
 #### The If statement
+* If in kotlin can be use as a statement or expression
+* kotlin dont has ternary operator but we can use "If" expression for the same
+* ![image](https://github.com/user-attachments/assets/c04fb0c9-24b5-486d-b0cb-0eeda12f0b63)
 * 
