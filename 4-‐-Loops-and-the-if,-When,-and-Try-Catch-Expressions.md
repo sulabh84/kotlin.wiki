@@ -19,4 +19,12 @@
 * exclude the last number
 * ![image](https://github.com/user-attachments/assets/2089c45c-c7c0-4594-8679-b520c3b76b21)
 * ![image](https://github.com/user-attachments/assets/dfa897d7-c6a3-4234-80d9-07c02a5405ac)
+* ![image](https://github.com/user-attachments/assets/cc4eb886-ebf2-4967-acdd-3f2df53fe2de)
+* we can also use "!in" to check if something is not in array
+* ![image](https://github.com/user-attachments/assets/41f23403-2f10-4d2d-8349-95ca8ee9268e)
+* ![image](https://github.com/user-attachments/assets/f4e98057-1a19-4675-83fb-c625e7c14304)
+* you can use indices to get the index of the loop counter
+* ![image](https://github.com/user-attachments/assets/371d916c-5f20-44a9-a104-41bb58f3ecc1)
+* we can use "forEach" or "forEachIndex" to iterate
+* ![image](https://github.com/user-attachments/assets/d37b448f-ffa0-4e74-b459-b16620d62942)
 * 
