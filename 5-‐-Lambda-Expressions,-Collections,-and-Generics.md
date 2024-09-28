@@ -84,4 +84,14 @@
 * ![image](https://github.com/user-attachments/assets/15e3eb0a-3461-4f3f-8222-4b598efe61ce)
 * filter function always return a new map and does not update the existing map
 * ![image](https://github.com/user-attachments/assets/a3997977-ba53-4118-8746-30e2fcf123a5)
+* ![image](https://github.com/user-attachments/assets/eb00bed4-6e2d-491e-b7d5-61ed89132120)
+* ![image](https://github.com/user-attachments/assets/9ca05a0e-cfe0-46ec-97f6-e9c4f2d61a65)
+* ![image](https://github.com/user-attachments/assets/e06c0cdc-9ce7-47d2-a011-50489ce6cecb)
+* ![image](https://github.com/user-attachments/assets/7ca1cb18-d5ae-431f-bc68-723bdd25d021)
+* ![image](https://github.com/user-attachments/assets/1343e638-9f4e-4278-bdc1-542fc556347d)
+* immutableMap.count { it.value.year > 2014 } - will return all cars with year greater than 2014
+* ![image](https://github.com/user-attachments/assets/7f893780-3126-4188-83ac-362fa208976d)
+* ![image](https://github.com/user-attachments/assets/f79e14cf-da67-4a97-9451-2de200f68bf1)
+* immutableMap.toSortedMap() - it will return the map sorted by its key
+* cars.sortedBy { it.year } - sort the list of cars by year
 * 
