@@ -105,4 +105,7 @@
 * Below code will not result anything because terminal operation is not given
 * ![image](https://github.com/user-attachments/assets/1c692248-8b6b-4772-bf52-017fcc41b752)
 * ![image](https://github.com/user-attachments/assets/76d6e47c-a659-4f3d-b5fe-7f128227609e)
+* ![image](https://github.com/user-attachments/assets/eff8f2dc-bcf3-4f1f-a660-c78d4a3c6214)
+* Above code without Sequence
+* ![image](https://github.com/user-attachments/assets/d21bb477-90db-4c62-bdab-1f88d9edcbc9)
 * 
