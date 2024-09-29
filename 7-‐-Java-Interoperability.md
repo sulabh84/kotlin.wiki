@@ -4,4 +4,19 @@
 * ![image](https://github.com/user-attachments/assets/70001170-ac81-49a2-9555-f7cc46b41d82)
 * ![image](https://github.com/user-attachments/assets/ddaca91b-4639-4926-9352-3b1fd0995cc9)
 * ![image](https://github.com/user-attachments/assets/0aa809fc-ec7d-495c-a0b6-53777b147221)
+#### More about calling java from kotlin
+* we can use properties in kotlin from java class if and only if getter/etter both are defined in java class
+* ![image](https://github.com/user-attachments/assets/b99bd0b3-4bad-4467-a472-ecd63f681312)
+* Kotlin does check for Checked Exception so if java method throw a checked exception then kotlin compiler will not force to write try/catch
+* ![image](https://github.com/user-attachments/assets/d6e48c12-c1e9-4564-b3ed-912bc9c7f2fc)
+* We can call above method in kotlin
+* ![image](https://github.com/user-attachments/assets/4d623da0-ddb3-4f84-b36a-cea0f90b0279)
+* When java function return void then kotlin understand it as Unit as kotlin dont have void 
+* ![image](https://github.com/user-attachments/assets/5c9bcbb8-2bc3-4caa-887f-c1fb7ddf976d)
+* ![image](https://github.com/user-attachments/assets/cac862f2-56f7-4014-ba23-13fc83bdf1de)
+* Object class of java is known as Any object in kotlin but it does not have wait, notify methods
+* To use wait, notify methods of Object class, we need to cast the Any object to java.lang.Object class
+* ![image](https://github.com/user-attachments/assets/164e32d4-ca92-4f19-9e06-1db887e8a149)
+* car.anObject.javaClass in kotlin is equal to car.anObject().getClass()
+* static fields of java to be used by companion objects
 * 
