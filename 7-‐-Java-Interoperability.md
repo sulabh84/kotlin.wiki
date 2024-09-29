@@ -54,4 +54,11 @@
 * ![image](https://github.com/user-attachments/assets/bbfb9e20-890d-466e-83dc-d94c41dafbe2)
 * ![image](https://github.com/user-attachments/assets/e38c2621-5b26-4656-bd80-5561ecbf937d)
 * ![image](https://github.com/user-attachments/assets/bc4f6157-cbd8-407d-ab09-303f5eadfa4f)
+* we will get below error if we pass null from java to a kotlin method which dont except null value
+* ![image](https://github.com/user-attachments/assets/2e41e32d-3d90-453d-b02f-c01a07058658)
+* we cant catch the thrown exception from a kotlin function in java as compiler says no exception is thrown as per the function declaration
+* ![image](https://github.com/user-attachments/assets/7ef0e8f7-685a-4eb6-9157-c785952ed392)
+* ![image](https://github.com/user-attachments/assets/5dd47954-dd07-4b49-966e-121024bc6be7)
+* To solve this we need to use @Throws annotion in kotlin function to tell java compiler that function can throw exception
+* ![image](https://github.com/user-attachments/assets/b4c01e43-0158-4658-9b66-213cdb7c6d4d)
 * 
