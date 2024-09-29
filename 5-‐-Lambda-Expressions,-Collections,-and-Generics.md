@@ -108,4 +108,8 @@
 * ![image](https://github.com/user-attachments/assets/eff8f2dc-bcf3-4f1f-a660-c78d4a3c6214)
 * Above code without Sequence
 * ![image](https://github.com/user-attachments/assets/d21bb477-90db-4c62-bdab-1f88d9edcbc9)
+* Sequence chain of the method call matter
+* ![image](https://github.com/user-attachments/assets/3cb33afb-d5ce-4be5-a163-0ea078b421af)
+* With "sequence" sequence of operation does not matter
+* ![image](https://github.com/user-attachments/assets/24666a92-ad3f-42f5-9457-cfdc53c36db5)
 * 
