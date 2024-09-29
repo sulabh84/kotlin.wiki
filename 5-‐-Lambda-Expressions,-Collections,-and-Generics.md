@@ -95,4 +95,14 @@
 * immutableMap.toSortedMap() - it will return the map sorted by its key
 * cars.sortedBy { it.year } - sort the list of cars by year
 #### Sequences in kotlin
+* if collection is too large to run function like filter, map can create multiple collection in between. so we need to use sequence
+* "kotlin sequence" is similar to "java streams"
+* Note: only use sequences in case of large collection and do not use it for small collection as kotlin collection is really optimized
+* In sequence every element is going to be evaluated one by one
+* ![image](https://github.com/user-attachments/assets/b350dd2e-db75-43fe-8bfe-ef48290ba00c)
+* it has intermediate operation which return a sequence and terminal operation will return the result
+* intermediate operation are lazy evaluated
+* Below code will not result anything because terminal operation is not given
+* ![image](https://github.com/user-attachments/assets/1c692248-8b6b-4772-bf52-017fcc41b752)
+* ![image](https://github.com/user-attachments/assets/76d6e47c-a659-4f3d-b5fe-7f128227609e)
 * 
