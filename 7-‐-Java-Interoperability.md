@@ -47,4 +47,11 @@
 * Now we can use Car.carComp() directly without "companion" instance
 * Accessing the "object" singleton class in java
 * ![image](https://github.com/user-attachments/assets/06f4ed21-cc3f-4561-9259-da47d039270e)
+* now in java we need to access the instance by SingletonObj.INSTANCE.doSomething() because kotlin will generate a single static instance of the Singleton class
+* What if we dont want the "INSTANCE" to be called in java then use @JvmStatic
+* ![image](https://github.com/user-attachments/assets/ecd59c92-154f-4838-bcc0-60f05b6698e7)
+* now in java we can use like SingletonObj.doSomething()
+* ![image](https://github.com/user-attachments/assets/bbfb9e20-890d-466e-83dc-d94c41dafbe2)
+* ![image](https://github.com/user-attachments/assets/e38c2621-5b26-4656-bd80-5561ecbf937d)
+* ![image](https://github.com/user-attachments/assets/bc4f6157-cbd8-407d-ab09-303f5eadfa4f)
 * 
