@@ -127,4 +127,9 @@
 * Here Number is an upper bound
 * we can also define two upper bounds as well like below
 * ![image](https://github.com/user-attachments/assets/ebcca350-00d4-4f9b-8838-b54c995cef46)
+* Note: When we don't define any upper bound then its "Nullable Any"
+* We need to write nullable for Generics if needed
+* ![image](https://github.com/user-attachments/assets/c1e85ea1-8fc7-4a82-9337-0ecff0ae3cb1)
+* Note: if you need to restrict to take only non-nullable type then specify the type, like below "Any" is defined without "?"
+* ![image](https://github.com/user-attachments/assets/16173eb5-759c-4677-93e6-725648d53bc2)
 * 
