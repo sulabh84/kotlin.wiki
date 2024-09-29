@@ -61,4 +61,10 @@
 * ![image](https://github.com/user-attachments/assets/5dd47954-dd07-4b49-966e-121024bc6be7)
 * To solve this we need to use @Throws annotion in kotlin function to tell java compiler that function can throw exception
 * ![image](https://github.com/user-attachments/assets/b4c01e43-0158-4658-9b66-213cdb7c6d4d)
-* 
+* How to call default params in java
+* Here java will get the non default param and require java to pass the value for default param as well
+* ![image](https://github.com/user-attachments/assets/eb13fe44-1ecf-4c94-aa11-4b11335dd1bd)
+* ![image](https://github.com/user-attachments/assets/11956516-cd58-424c-bd16-f92c1afad0e9)
+* to solve this issue we need to use @JvmOverloads annotation to tell compiler to generate all possible function combination
+* Below will work in java
+* ![image](https://github.com/user-attachments/assets/fabd19b0-562d-491e-bba4-b53f2b0d5280)
