@@ -142,6 +142,7 @@
 * ![image](https://github.com/user-attachments/assets/1105b61b-265c-4df6-9ef4-baa102b25464)
 #### Generics: Reified Parameters in Kotlin
 * Note: We will use "Reification" only in case we want to check type of a generic inside a function otherwise no need
+* Reified can only be used with "inline" functions, not any other place
 * Below will have error because until run time compiler wouldn't know what type "T" is
 * ![image](https://github.com/user-attachments/assets/e20608fc-bba4-4d51-8f70-ec22dd77ab1e)
 * We have to use "Reification" along with "inline function" rectify the above code
