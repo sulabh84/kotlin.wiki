@@ -147,4 +147,11 @@
 * ![image](https://github.com/user-attachments/assets/e20608fc-bba4-4d51-8f70-ec22dd77ab1e)
 * We have to use "Reification" along with "inline function" rectify the above code
 * ![image](https://github.com/user-attachments/assets/714586f6-c912-4e8a-aff1-ee66a73508f2)
+#### Generics: Covariance
+* Immutable collection is Covariant but Mutable collection not Covariant
+* Below code has compilation issue while the same code will work with immutable collection
+* ![image](https://github.com/user-attachments/assets/c3e27d22-631a-4037-8adc-f98ce028497b)
+* we are treating list of short as list of numbers and we were able to do this with immutable list
+* we are saying we want list of short is a subtype of list of Number
+* if we have to preserve the subtype while working Generics then we need to define the subtype as covariant
 * 
