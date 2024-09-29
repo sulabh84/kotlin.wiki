@@ -161,4 +161,19 @@
 * Cons: Above Garden is a Covariant so we can only use it for "out" positions
 * Kotlin has notion of "in" and "out" position
 * Function parameters are treated as "in" position and Function return type is a "out" position
+* ![image](https://github.com/user-attachments/assets/a4ab30e5-4612-4bf1-a068-d5e7a0702363)
+* "in" is restricted here because if "in" is allowed and we have garden to Rose then we can also add Lily as well in Garden of Rose but if "in" is not allowed then only Rose can be added, not any other type of Flower
+* Go back to List example
+* Mutable list is "Invariant" because there is no "out" position in Mutable list Generic type
+* We can use "@UnsafeVariance" annotation to say compiler that we are getting parameter but it is not going to change anything
+* So it suppresses the compiler error
+* ![image](https://github.com/user-attachments/assets/54dcb5dd-a42e-430c-92a8-e97f68778e3e)
+* So if a class has Covariant Generic type then it will not let you add any function with parameter which can change the state
+* To solve the MutableList with Covariance, we need to use List type because it is type of Covariance
+* But it will not let you change the state of the class so below example you see error while we add float type
+* ![image](https://github.com/user-attachments/assets/0a3f5f63-0a4d-49d6-ab44-b6d39ef30003)
+* Below example, constructor parameter cannot use T as "var" because it will have setter method as well since Generic type is Covariance so it will not allow in the constructor to have Invariant type which can change the state
+* ![image](https://github.com/user-attachments/assets/a66e7092-ade8-4a22-8255-f49d04fd0a36)
+* private function does not have "in" and "out" positions, so it can be used for Covariant type of class because it will not change the state
+* ![image](https://github.com/user-attachments/assets/044eb67c-85ee-4732-9a49-1d39b5815486)
 * 
