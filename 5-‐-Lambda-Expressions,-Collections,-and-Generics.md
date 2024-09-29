@@ -126,5 +126,5 @@
 * ![image](https://github.com/user-attachments/assets/17c51293-1df8-4029-96d9-baeea6472522)
 * Here Number is an upper bound
 * we can also define two upper bounds as well like below
-* ![image](https://github.com/user-attachments/assets/f8014094-a8c4-4c03-bfcd-9dcb7602807c)
+* ![image](https://github.com/user-attachments/assets/ebcca350-00d4-4f9b-8838-b54c995cef46)
 * 
