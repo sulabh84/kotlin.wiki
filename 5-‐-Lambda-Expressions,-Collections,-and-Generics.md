@@ -132,4 +132,12 @@
 * ![image](https://github.com/user-attachments/assets/c1e85ea1-8fc7-4a82-9337-0ecff0ae3cb1)
 * Note: if you need to restrict to take only non-nullable type then specify the type, like below "Any" is defined without "?"
 * ![image](https://github.com/user-attachments/assets/16173eb5-759c-4677-93e6-725648d53bc2)
+* we can not check Generic type on compile time like "string instanceof List<String>" compiler will throw error in java
+* but in kotlin above will work
+* ![image](https://github.com/user-attachments/assets/e62d273f-f83d-4b4a-8437-0806db81b596)
+* In Kotlin we need to define type of the generics so below is going give compile time error
+* ![image](https://github.com/user-attachments/assets/585004ff-6511-4ab6-9fff-c84f92b9b664)
+* ![image](https://github.com/user-attachments/assets/304b8287-e89d-4452-885c-f594944b5c5e)
+* ![image](https://github.com/user-attachments/assets/1a62524f-77f8-4aba-9707-b551653d0c9c)
+* ![image](https://github.com/user-attachments/assets/1105b61b-265c-4df6-9ef4-baa102b25464)
 * 
