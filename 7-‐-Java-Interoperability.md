@@ -19,4 +19,12 @@
 * ![image](https://github.com/user-attachments/assets/164e32d4-ca92-4f19-9e06-1db887e8a149)
 * car.anObject.javaClass in kotlin is equal to car.anObject().getClass()
 * static fields of java to be used by companion objects
+* below x and xString are public static variable and method in java
+* ![image](https://github.com/user-attachments/assets/1da86e12-cd48-4704-b62a-430adc647a98)
+#### Calling kotlin from java
+* calling kotlin top level funtion in java
+* below topLevel() function to call in java
+* ![image](https://github.com/user-attachments/assets/68a5d793-ec8b-4a0b-9fc3-887ba212771d)
+* we need to use a static class with name of the file in java as kotlin create a static class for the top level function
+* ![image](https://github.com/user-attachments/assets/3092c198-bd32-4cfd-87e4-33f2d8a24bad)
 * 
