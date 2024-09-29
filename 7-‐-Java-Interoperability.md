@@ -45,4 +45,6 @@
 * but we can do it as well by using @JvmStatic annotation
 * ![image](https://github.com/user-attachments/assets/907c5d17-db4e-4982-9afd-38918105064d)
 * Now we can use Car.carComp() directly without "companion" instance
+* Accessing the "object" singleton class in java
+* ![image](https://github.com/user-attachments/assets/06f4ed21-cc3f-4561-9259-da47d039270e)
 * 
