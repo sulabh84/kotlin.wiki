@@ -27,4 +27,6 @@
 * ![image](https://github.com/user-attachments/assets/68a5d793-ec8b-4a0b-9fc3-887ba212771d)
 * we need to use a static class with name of the file in java as kotlin create a static class for the top level function
 * ![image](https://github.com/user-attachments/assets/3092c198-bd32-4cfd-87e4-33f2d8a24bad)
+* But in above if we have a class called CarKt already then we cant use it in java so we need to rename the kotlin static class using below code
+* ![image](https://github.com/user-attachments/assets/509cb870-4b8e-47e5-8622-85e0a1914232)
 * 
