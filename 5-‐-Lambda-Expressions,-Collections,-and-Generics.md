@@ -176,4 +176,13 @@
 * ![image](https://github.com/user-attachments/assets/a66e7092-ade8-4a22-8255-f49d04fd0a36)
 * private function does not have "in" and "out" positions, so it can be used for Covariant type of class because it will not change the state
 * ![image](https://github.com/user-attachments/assets/044eb67c-85ee-4732-9a49-1d39b5815486)
+#### Generics: Contravariance
+* When you try to pass Parent class object to Child class Generic type like Flower object to a RoseGarden or DeffodilGarden
+* Contravariance is an opposite form of Covariance
+* Here we are saying we want to accept Rose and if Subclasses
+* Contravariance will work with "in" positions because it will accept parent type in a function
+* ![image](https://github.com/user-attachments/assets/683ffebb-2ad7-4f2f-bdcd-893a61b19be4)
+* Cons: with Contravariance we can only write it and not read it unlike Covariance where we can read it but not write it
+* basically Rose can be understood as Flower but Flower cannot be understood as Rose
+* Both Covariance and Contravariance are called "Declaration side variance"
 * 
