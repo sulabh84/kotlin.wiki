@@ -154,4 +154,11 @@
 * we are treating list of short as list of numbers and we were able to do this with immutable list
 * we are saying we want list of short is a subtype of list of Number
 * if we have to preserve the subtype while working Generics then we need to define the subtype as covariant
+* If something is covariant then subtype is preserved otherwise not like immutable collection is Covariant but Mutable Collection is not covariant
+* Number type in above example is a "Invariant" and if we want to have all subtype of Number as Generics then we need to make it as "Covariant"
+* To make it we need to define Generic type with "out"
+* ![image](https://github.com/user-attachments/assets/27408aaf-ac23-46ce-8db7-11cf78acc1ed)
+* Cons: Above Garden is a Covariant so we can only use it for "out" positions
+* Kotlin has notion of "in" and "out" position
+* Function parameters are treated as "in" position and Function return type is a "out" position
 * 
