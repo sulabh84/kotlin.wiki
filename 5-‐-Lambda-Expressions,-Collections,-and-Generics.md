@@ -148,6 +148,7 @@
 * We have to use "Reification" along with "inline function" rectify the above code
 * ![image](https://github.com/user-attachments/assets/714586f6-c912-4e8a-aff1-ee66a73508f2)
 #### Generics: Covariance
+* in java, it is represented by List<? extends Car>
 * Immutable collection is Covariant but Mutable collection not Covariant
 * Below code has compilation issue while the same code will work with immutable collection
 * ![image](https://github.com/user-attachments/assets/c3e27d22-631a-4037-8adc-f98ce028497b)
@@ -177,6 +178,7 @@
 * private function does not have "in" and "out" positions, so it can be used for Covariant type of class because it will not change the state
 * ![image](https://github.com/user-attachments/assets/044eb67c-85ee-4732-9a49-1d39b5815486)
 #### Generics: Contravariance
+* in java, it is represented by List<? super Car>
 * When you try to pass Parent class object to Child class Generic type like Flower object to a RoseGarden or DeffodilGarden
 * Contravariance is an opposite form of Covariance
 * Here we are saying we want to accept Rose and if Subclasses
@@ -185,4 +187,11 @@
 * Cons: with Contravariance we can only write it and not read it unlike Covariance where we can read it but not write it
 * basically Rose can be understood as Flower but Flower cannot be understood as Rose
 * Both Covariance and Contravariance are called "Declaration side variance"
+#### Generics: Use-Site Variance
+* we cannot pass list of Car and list of Ford in copyCars because generics need same type
+* But we can have list of car reference but object of list of fords and then it will work but question is why
+* ![image](https://github.com/user-attachments/assets/68b8b8bb-ef06-44fd-97b4-99a0937cfd8b)
+* we can make covariance for read side and contravariance for write side 
+* ![image](https://github.com/user-attachments/assets/9e07ce5a-f8ff-4d82-9483-6f28903e8445)
+* This is called "Use-Site" variance or "Type Projection"
 * 
