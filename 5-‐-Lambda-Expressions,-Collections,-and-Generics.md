@@ -112,4 +112,19 @@
 * ![image](https://github.com/user-attachments/assets/3cb33afb-d5ce-4be5-a163-0ea078b421af)
 * With "sequence" sequence of operation does not matter
 * ![image](https://github.com/user-attachments/assets/24666a92-ad3f-42f5-9457-cfdc53c36db5)
+#### Generics in kotlin
+* ![image](https://github.com/user-attachments/assets/30c60fa7-7c7e-4270-afa6-6371a177f854)
+* We can use Generics to above issue
+* ![image](https://github.com/user-attachments/assets/317a5bd4-ee0a-4921-a359-0b1687cc4bee)
+* "<T>" after "fun" is called type parameter declaration
+* We can rewrite the above with "extension" function 
+* ![image](https://github.com/user-attachments/assets/2fa07530-83fe-45be-812a-9704d3304573)
+#### Generics: Functions and Erasure
+* Below will have error because with Generics we dont know the type of the variable
+* ![image](https://github.com/user-attachments/assets/546db684-ed07-42f4-b9df-fdccfd1ba3ae)
+* We can define the above Generic with Number which is parent of all the number classes
+* ![image](https://github.com/user-attachments/assets/17c51293-1df8-4029-96d9-baeea6472522)
+* Here Number is an upper bound
+* we can also define two upper bounds as well like below
+* ![image](https://github.com/user-attachments/assets/f8014094-a8c4-4c03-bfcd-9dcb7602807c)
 * 
