@@ -29,4 +29,20 @@
 * ![image](https://github.com/user-attachments/assets/3092c198-bd32-4cfd-87e4-33f2d8a24bad)
 * But in above if we have a class called CarKt already then we cant use it in java so we need to rename the kotlin static class using below code
 * ![image](https://github.com/user-attachments/assets/509cb870-4b8e-47e5-8622-85e0a1914232)
+* ![image](https://github.com/user-attachments/assets/25b71086-2b9c-41ff-82b8-da348facc335)
+* How to call externsion function written from kotlin in java
+* ![image](https://github.com/user-attachments/assets/24b39236-25ea-40c5-808b-8fdc3076e351)
+* ![image](https://github.com/user-attachments/assets/d8a60a8b-c84d-4fa6-96ce-cced5f32835c)
+* If kotlin generate static set then java updates will not reflect
+* ![image](https://github.com/user-attachments/assets/8c10f8d4-444c-4bcb-a140-b86d62673bfd)
+* ![image](https://github.com/user-attachments/assets/7988c22f-fcc5-44e3-9f33-1c4a6ddfa0de)
+* if we want to use like car.model without getter/setter in java for kotlin field then we need to use @JvmField in kotlin
+* ![image](https://github.com/user-attachments/assets/87bef85e-02a4-47ac-9dd4-0e1a390f91d3)
+* we can use @JvmField for private properties, overridden properties
+#### Annotations when calling kotlin from java
+* how to companion object in java?
+* we can use Car.companion.carComp() in java, here we cant remove the "comapnion" instance unlike kotlin
+* but we can do it as well by using @JvmStatic annotation
+* ![image](https://github.com/user-attachments/assets/907c5d17-db4e-4982-9afd-38918105064d)
+* Now we can use Car.carComp() directly without "companion" instance
 * 
