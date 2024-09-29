@@ -94,4 +94,5 @@
 * ![image](https://github.com/user-attachments/assets/f79e14cf-da67-4a97-9451-2de200f68bf1)
 * immutableMap.toSortedMap() - it will return the map sorted by its key
 * cars.sortedBy { it.year } - sort the list of cars by year
+#### Sequences in kotlin
 * 
